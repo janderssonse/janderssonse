@@ -9,7 +9,7 @@ Have fun, happy hacking!
   
 <a href="https://codefloe.org/hanklank" target="_blank" rel="noreferrer">Codefloe User Profile</a>
 
-<a href="https://itiquette.codefloe.page" target="_blank" rel="noreferrer">Blog etc.</a>
+<a href="https://hanklank.itiquette.org" target="_blank" rel="noreferrer">Blog etc.</a>
 
 <a href="https://github.com/itiquette" target="_blank" rel="noreferrer">GitHub maintained projects (Itiquette)</a>  
 
